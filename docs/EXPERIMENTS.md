@@ -22,7 +22,7 @@ rod side through a quick-exhaust valve (1V4). Gauges 1Z1 (cap side) and 1Z2 (rod
 
 **Hypothesis.** The cylinder extends only while both buttons are held; it extends fast, because
 1V4 dumps the rod side at the cylinder; it returns at a speed set by 1V3 alone,
-v = C ρ0 R T0 / A1 ([physics §6](PHYSICS.md#6-results-this-predicts-in-closed-form)).
+$v = C \rho_0 R T_0 / A_1$ ([physics §6](PHYSICS.md#6-results-this-predicts-in-closed-form)).
 
 **Procedure.** Both buttons held from 1 s to 3 s (E1-01); each button alone (E1-02, E1-03); 1S2
 released half way through the extension (E1-04); 1S2 pressed 1.5 s after 1S1 (E1-05); 1V3 at
@@ -63,7 +63,7 @@ pass 1V3, and the pressure rises until the flow through it matches the piston's 
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | return time (s) | 0.197 | 0.228 | 0.281 | 0.420 | 0.600 | 1.151 | 2.256 | 4.440 |
 | return speed (m/s) | 0.798 | 0.648 | 0.506 | 0.315 | 0.211 | 0.106 | 0.053 | 0.026 |
-| predicted v = C ρ0 R T0 / A1 (m/s) | 1.060 | 0.742 | 0.530 | 0.318 | 0.212 | 0.106 | 0.053 | 0.026 |
+| predicted $v = C \rho_0 R T_0 / A_1$ (m/s) | 1.060 | 0.742 | 0.530 | 0.318 | 0.212 | 0.106 | 0.053 | 0.026 |
 | delay before moving (s) | 0.072 | 0.072 | 0.084 | 0.108 | 0.132 | 0.240 | 0.420 | 0.780 |
 | extension time (s) | 0.094 | 0.094 | 0.094 | 0.094 | 0.094 | 0.095 | 0.095 | 0.095 |
 
@@ -121,7 +121,7 @@ retracted).
 | return speed (m/s) | 0.781 | 0.500 | 0.314 | 0.211 | 0.106 |
 
 Extending, the throttled air leaves the rod side (area A2), returning the cap side (A1): the
-ratio of the speeds, 0.127/0.106 = 1.20 at 10 %, is A1/A2 = 1.19, as v = C ρ0 R T0 / A predicts.
+ratio of the speeds, 0.127/0.106 = 1.20 at 10 %, is $A_1/A_2 = 1.19$, as $v = C \rho_0 R T_0 / A$ predicts.
 
 ![throttle](img/E2_throttle.png)
 
@@ -153,8 +153,8 @@ through a roller valve (1S2) that the piston actuates beyond 75 mm. A workpiece 
 ![pressure stamp circuit](img/circuit_pressure_stamp.png)
 
 **Hypothesis.** During free motion the cap side holds only what friction needs; held by the
-workpiece it rises, and at the setting p_set the cylinder returns: the force on the workpiece
-is p_set A1 minus friction.
+workpiece it rises, and at the setting $p_{\mathrm{set}}$ the cylinder returns: the force on the workpiece
+is $p_{\mathrm{set}} A_1$ minus friction.
 
 **Procedure.** Settings 1 to 5 bar with a slow approach (1V3 at 10 %, E3-P) and a fast one (30 %,
 E3-F); without the roller gate at 2 and 4 bar; meter-out instead of meter-in; the button held
@@ -169,11 +169,11 @@ side rises through the 10 % throttle, and 1V1 reverses at 1.600 s with 117.5 N o
 | setting (bar) | 1 | 2 | 3 | 4 | 5 |
 |---|---:|---:|---:|---:|---:|
 | force at reversal, slow approach (N) | 27.7 | 54.4 | 85.7 | 117.5 | 149.7 |
-| p_set A1 − F_c (N) | 23.4 | 54.8 | 86.2 | 117.7 | 149.1 |
+| $p_{\mathrm{set}} A_1 - F_c$ (N) | 23.4 | 54.8 | 86.2 | 117.7 | 149.1 |
 | force at reversal, fast approach (N) | 42.1 | 42.1 | 86.5 | 118.1 | 149.2 |
 | pressing time, slow (s) | 0.10 | 0.22 | 0.35 | 0.48 | 0.65 |
 
-From 2 bar up, the slow approach gives F = p_set A1 − F_c within 0.6 N (F_c = 8 N, the sliding
+From 2 bar up, the slow approach gives $F = p_{\mathrm{set}} A_1 - F_c$ within 0.6 N ($F_c = 8$ N, the sliding
 friction). At 1 bar the setting is below the 1.2–1.9 bar the cap side holds just to move the
 piston: the sequence valve is already switched when the roller gate opens, and the return
 starts at the gate, not at a force. With the fast approach the same happens up to 2 bar (42 N,
@@ -238,4 +238,4 @@ E1 return time and speed (1V3 30 %), and the E3 force at reversal (4 bar):
 The extension time depends mostly on the flow capacity of the cylinder port and the 5/2 valve
 (estimated): it is the least certain result, to within about −20 %/+50 %. The return speed
 depends on the throttle's conductance (from its datasheet) and the critical ratio b (estimated):
-within about ±14 %. The stamp force depends on friction only: it is p_set A1 − F_c.
+within about ±14 %. The stamp force depends on friction only: it is $p_{\mathrm{set}} A_1 - F_c$.

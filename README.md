@@ -44,7 +44,7 @@ position, pistons move with the simulated position, gauges read the simulated pr
 
 ## Results in brief
 
-- **Return speed under meter-out is set by the throttle alone:** v = C ρ0 R T0 / A, the
+- **Return speed under meter-out is set by the throttle alone:** $v = C \rho_0 R T_0 / A$, the
   conductance of the choked throttle over the piston area. The simulations match it within 1 %
   from 2.5 % to 30 % opening, at any supply from 3 to 6 bar ([E1](docs/EXPERIMENTS.md#e1-two-hand-press)).
 - **The quick-exhaust valve** shortens the extension from 0.123 s to 0.094 s (−24 %); the return
@@ -53,7 +53,7 @@ position, pistons move with the simulated position, gauges read the simulated pr
   late still starts the press), and releasing a button mid-stroke does not stop a 94 ms stroke.
 - **Meter-out holds the speed against the load** (−3 % with 60 N against it); meter-in follows
   the load (−42 %) and lets a pulling load run away (+30 %) ([E2](docs/EXPERIMENTS.md#e2-automatic-reciprocation)).
-- **A pressure sequence valve sets the press force** F = p_set A1 − F_c (within 0.6 N from 2 to
+- **A pressure sequence valve sets the press force** $F = p_{\mathrm{set}} A_1 - F_c$ (within 0.6 N from 2 to
   5 bar), provided the approach is metered in and the valve is enabled only near the work: the
   breakaway pressure peak and meter-out both defeat it ([E3](docs/EXPERIMENTS.md#e3-pressure-dependent-stamping)).
 

@@ -40,7 +40,7 @@ to watch, and what to change; each change has an expected outcome you can check.
 | **L03** Indirect control | signal valve and power valve; pilot delay and hysteresis | ![L03](img/lesson_L03.png) |
 | **L04** OR | the shuttle valve; why not a plain junction | ![L04](img/lesson_L04.png) |
 | **L05** AND | the two-pressure valve; the core of a two-hand control | ![L05](img/lesson_L05.png) |
-| **L06** Speed control | meter-out and meter-in; v = C ρ0 R T0 / A | ![L06](img/lesson_L06.png) |
+| **L06** Speed control | meter-out and meter-in; $v = C \rho_0 R T_0 / A$ | ![L06](img/lesson_L06.png) |
 | **L07** Quick exhaust | exhausting at the cylinder | ![L07](img/lesson_L07.png) |
 | **L08** Memory | the double-pilot valve; overlapping signals | ![L08](img/lesson_L08.png) |
 
