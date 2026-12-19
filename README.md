@@ -8,6 +8,10 @@ dragged, dropped, connected and run in OMEdit, OpenModelica's graphical editor, 
 after a simulation: pistons move, chambers and lines fill with pressure, valves show their active
 position, gauges read live ([learn](docs/LEARN.md)).
 
+![OpenModelica](https://img.shields.io/badge/OpenModelica-OMEdit-4aa3df)
+![Platforms](https://img.shields.io/badge/runs%20on-Windows%20%C2%B7%20macOS%20%C2%B7%20Linux-blue)
+![License](https://img.shields.io/badge/license-MIT-green)
+
 ## Start in five minutes
 
 1. **Get it:** green **Code** button above → **Download ZIP**, unzip.
@@ -106,7 +110,7 @@ Other apparatus of the same laboratory, each in its own repository:
 [temperature control (Arduino)](https://github.com/Samarth030312/arduino-temperature-control-lab),
 [water-level control (Arduino)](https://github.com/Samarth030312/arduino-water-level-control-lab).
 
-## Licence and trademarks
+## License and trademarks
 
 MIT ([LICENSE](LICENSE)). Third-party software and cited sources: [THIRD_PARTY.md](THIRD_PARTY.md).
 
